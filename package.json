@@ -1,6 +1,6 @@
 {
   "name": "@openasy/runtime-agent",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "OpenAsy Runtime agent: next to Falco on each host, it sends what Falco sees and reads the watched files, read-only, and runs nothing Runtime sends.",
   "license": "AGPL-3.0-only",
