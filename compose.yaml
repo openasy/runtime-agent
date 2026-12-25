@@ -7,7 +7,7 @@
 # The enrolment token comes from Runtime, under Hosts; the agent needs it once and keeps its own secret afterwards.
 services:
   falco:
-    image: falcosecurity/falco:0.45.1
+    image: falcosecurity/falco:0.45.2
     restart: unless-stopped
     # eBPF needs the host's kernel: Falco runs privileged, in the host's PID and network namespaces, as it documents.
     privileged: true
