@@ -3,7 +3,7 @@
 # The agent needs no tool of its own: Falco is the sensor, in its own container, and the agent reads files with Node.
 # Debian slim rather than distroless, as for the other agents. The agent has no runtime dependencies: Node runs the
 # TypeScript sources directly.
-FROM node:26.12.0-trixie-slim
+FROM node:26.15-trixie-slim
 RUN rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx /opt/yarn* /usr/local/bin/yarn* \
   && mkdir -p /data && chown node:root /data && chmod 0770 /data
 WORKDIR /app
