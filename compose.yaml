@@ -22,7 +22,7 @@ services:
       - ./falco/openasy_rules.yaml:/etc/falco/rules.d/openasy_rules.yaml:ro
 
   runtime-agent:
-    image: ghcr.io/openasy/runtime-agent:0.1.1 # always the same version as runtime
+    image: ghcr.io/openasy/runtime-agent:0.2.0 # always the same version as runtime
     restart: unless-stopped
     network_mode: host # Falco reaches it on 127.0.0.1:2801, and it reaches Falco's web server on 127.0.0.1:8765
     read_only: true
